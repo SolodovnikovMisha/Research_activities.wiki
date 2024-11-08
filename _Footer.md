@@ -15,7 +15,8 @@
 Улучшение примитивного кода, сохраняя его способность полного прохождения набора тестов. В процессе рефакторинга происходит обновление набора тестов, тем самым зацикливая пункты №6 и №2.
 Для понимания основной сути TDD можно рассмотреть более простую структуру, состоящую из трех пунктов:
 ### Красный-зеленый-рефакторинг.
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Ffirminiq.com%2Ftest-driven-development-tdd-and-its-impact-on-quality-assurance-qa%2F&psig=AOvVaw09mOjpVtiMct32udA2VjoO&ust=1731138457146000&source=images&cd=vfe&opi=89978449&ved=0CBcQjhxqFwoTCPiIjL2fzIkDFQAAAAAdAAAAABAI)Красный – создание и проверка тестов, необходимых для реализации нового модуля.
+https://www.google.com/url?sa=i&url=https%3A%2F%2Ffirminiq.com%2Ftest-driven-development-tdd-and-its-impact-on-quality-assurance-qa%2F&psig=AOvVaw09mOjpVtiMct32udA2VjoO&ust=1731138457146000&source=images&cd=vfe&opi=89978449&ved=0CBcQjhxqFwoTCPiIjL2fzIkDFQAAAAAdAAAAABAI
+Красный – создание и проверка тестов, необходимых для реализации нового модуля.
 Зеленый – реализация простейшего варианта модуля, способного пройти ранее созданный набор тестов.
 Рефакторинг – улучшение модуля.
 TDD можно использовать не только в разработке программного обеспечения, но и в создании различных продуктов, например, печатных плат.
